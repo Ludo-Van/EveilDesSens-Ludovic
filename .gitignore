@@ -1,0 +1,51 @@
+# Fichiers de configuration sensibles
+connexionbdd.php
+config/database.php
+config/mail.php
+.env
+.env.local
+.env.production
+
+# Dossiers de dépendances
+vendor/
+node_modules/
+
+# Fichiers de logs et cache
+*.log
+logs/
+error.log
+cache/
+backups/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Uploads sensibles (garder le dossier mais pas certains fichiers)
+uploads/*.pdf
+uploads/*.doc
+uploads/*.docx
+uploads/private/
+!uploads/.gitkeep
+
+# Sessions PHP
+sessions/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Certificats et clés
+*.pem
+*.key
+*.crt
+
+# Données de test
+test_data/
+
+# Rapports de diagnostic
+diagnostic_*.html
