@@ -409,6 +409,59 @@ h1 {
     color: #b8941f;
 }
 
+/* PORTFOLIO */
+.portfolio-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.tag {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    background: var(--secondary-color);
+    border: 1px solid var(--border-color);
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.portfolio-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.btn-link {
+    color: var(--accent-gold);
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+.btn-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 2px;
+    background: var(--accent-gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
+
+.btn-link:hover::after {
+    transform: scaleX(1);
+}
+
+.btn-link.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
 /* SECTION INTRO */
 .intro-section {
     background: white;

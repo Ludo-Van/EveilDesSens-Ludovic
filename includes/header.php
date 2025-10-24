@@ -28,6 +28,7 @@
                     </div>
                 </li>
                 <li><a href="galerie.php" <?php echo (basename($_SERVER['PHP_SELF']) == 'galerie.php') ? 'class="active"' : ''; ?> aria-label="Galerie">Galerie</a></li>
+                <li><a href="portfolio.php" <?php echo (basename($_SERVER['PHP_SELF']) == 'portfolio.php') ? 'class="active"' : ''; ?> aria-label="Portfolio">Portfolio</a></li>
                 <li><a href="reservation.php" <?php echo (basename($_SERVER['PHP_SELF']) == 'reservation.php') ? 'class="active"' : ''; ?> aria-label="Réservation">Réservation</a></li>
                 <li><a href="contact.php" <?php echo (basename($_SERVER['PHP_SELF']) == 'contact.php') ? 'class="active"' : ''; ?> aria-label="Contact">Contact</a></li>
                 <?php if(isset($_SESSION["connecte"]) && $_SESSION["connecte"]): ?>

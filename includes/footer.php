@@ -9,6 +9,7 @@
                     <a href="restaurant.php">Le Restaurant</a>
                     <a href="carte.php">La Carte & Menus</a>
                     <a href="galerie.php">Galerie</a>
+                    <a href="portfolio.php">Portfolio</a>
                     <a href="reservation.php">Réservation</a>
                     <a href="contact.php">Contact</a>
                 </div>
